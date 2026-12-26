@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <application
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:label="Cash FA • Assistant"
+        android:allowBackup="false"
+        android:requestLegacyExternalStorage="true">
+        <provider
+            android:name=".Installer"
+            android:exported="false"
+            android:authorities="fr.quest.cashassistant.installer"
+            android:grantUriPermissions="true"/>
+        <activity android:name=".Main" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

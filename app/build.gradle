@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application' version '8.5.2'
+}
+
+android {
+    namespace 'fr.quest.cashassistant'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'fr.quest.cashassistant'
+        minSdk 26
+        targetSdk 29
+        versionCode 4
+        versionName '1.3'
+    }
+    androidResources { noCompress += ['zip', 'apk', 'dll'] }
+}

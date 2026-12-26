@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.dll
+*.zip
+*.jks
+*.keystore
+*.p12
+.env*
+app/src/main/assets/
+quest-epic.json
